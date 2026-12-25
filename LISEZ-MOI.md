@@ -6,8 +6,8 @@ Une phrase qui décrit l'application et à qui elle s'adresse.
 - Prénom NOM — abderahmane Hossni
 - Prénom NOM — Abdellah houssini
 - Prénom NOM — reda ennda
-- Prénom NOM _ Yahya asaklil
-- 
+- Prénom NOM — Yahya asaklil
+  
 ## Fonctionnalités
 - Visiteur : ...
 - Membre connecté : ...
