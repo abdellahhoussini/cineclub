@@ -1,6 +1,6 @@
 CineClub
 
-Une phrase qui décrit l'application et à qui elle s'adresse.
+un site web pour la résérvation des places à l'aide d'achat des ticket dans des différent cinema, à l'aide de la base de donnée phpMyadmin, des fichier php et xampp ce projet a été réalisé. 
 Équipe
 
     Prénom NOM — abderahmane Hossni
